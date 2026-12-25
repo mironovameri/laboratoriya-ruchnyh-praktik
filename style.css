@@ -1,6 +1,6 @@
-@font-face {font-family:"Inter Tight";src:url("assets/inter.ttf");font-weight:100 900}
-@font-face {font-family:"Whimsy Mitrakisa";src:url("assets/whimsy.ttf")}
-@font-face {font-family:"Suisse Intl";src:url("assets/suisse.otf")}
+@font-face {font-family:"Inter Tight";src:url("inter.ttf");font-weight:100 900}
+@font-face {font-family:"Whimsy Mitrakisa";src:url("whimsy.ttf")}
+@font-face {font-family:"Suisse Intl";src:url("suisse.otf")}
 html {scroll-behavior:smooth;background:#fbfbf4}
 ::target-text {background-color:transparent;color:inherit}
 body {
